@@ -1,0 +1,4 @@
+# Install matching PyTorch and torchvision builds first (see README).
+numpy==1.26.4
+einops==0.8.1
+timm==0.6.13
