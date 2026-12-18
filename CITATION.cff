@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite its archived version."
+title: "PRISM-DA: Regional single-step data assimilation and FY-4B/AGRI preprocessing"
+type: software
+version: "0.2.0"
+authors:
+  - family-names: Guo
+    given-names: Xiaoyi
+repository-code: "https://github.com/xiaoyiGuoe/PRISM-DA"
+abstract: "Source code for single-step data assimilation and FY-4B/AGRI preprocessing. The archive contains no satellite observations or lookup files. Project-owned code is Apache-2.0; third-party code retains applicable terms described in THIRD_PARTY_NOTICES.md."

@@ -6,11 +6,11 @@
 
 ![Single-step design: the 24-hour forecast background, ERA5-derived model-variable observations, and FY-4B native pixels enter the frozen v6 PRISM-DA system, which returns one 24-channel analysis.](docs/prism-da-single-step.png)
 
-[Release status](#release-status) · [Quick start](#quick-start) · [Output format](#output-format) · [Demo inputs](#demo-inputs) · [Licensing](#licensing) · [Vector diagram](docs/single-step.svg)
+[Release status](#release-status) · [FY-4B preprocessing](#fy-4b-preprocessing) · [Quick start](#quick-start) · [Output format](#output-format) · [Demo inputs](#demo-inputs) · [Licensing](#licensing) · [Vector diagram](docs/single-step.svg)
 
 ## Release status
 
-The [`v0.1.0` release](../../releases) is **weights only**. The complete demo cannot be run directly from this repository and its current attachments.
+The final model weights remain in the [`v0.1.0` release](../../releases/tag/v0.1.0). Its attachments are **weights only**. The `v0.2.0` software version extends the source release with FY-4B/AGRI preprocessing code; it includes no licensed observation files or copied model-weight attachments. The complete demo cannot be run directly from this repository and the available attachments.
 
 | Attached file | Contents |
 | :-- | :-- |
@@ -19,6 +19,12 @@ The [`v0.1.0` release](../../releases) is **weights only**. The complete demo ca
 | `SHA256SUMS` | Checksums for the two attachments above |
 
 The September 2025 demo inputs will be uploaded only after the relevant data providers grant permission and the applicable distribution terms are confirmed. The current attachments do not include those inputs, satellite grid mappings, or the other runtime files required to reconstruct the model. The placeholder ZIP is not a valid inference input.
+
+## FY-4B preprocessing
+
+The [satellite preprocessing tools](fy4b_preprocessing/README.md) provide the source implementation for GEO satellite-zenith extraction, preparation of native 4 km AGRI channel 08–15 brightness temperatures and masks, and the coarse 0.25° grid-mean observation path.
+
+Researchers must obtain matching raw FDI files and geometry inputs independently from an authorized source. Using the same source data and processing configuration allows the satellite preprocessing to be reproduced without redistributing the restricted inputs. These code-only tools do not release the missing demonstration dataset or additional training and evaluation software.
 
 ## What this release does
 

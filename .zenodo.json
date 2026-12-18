@@ -1,0 +1,19 @@
+{
+  "title": "PRISM-DA: Regional single-step data assimilation and FY-4B/AGRI preprocessing",
+  "creators": [
+    {
+      "name": "Guo, Xiaoyi"
+    }
+  ],
+  "description": "Source code for PRISM-DA single-step regional atmospheric data assimilation and the original FY-4B/AGRI satellite preprocessing paths, including GEO extraction, native 4 km pixel preparation, and 0.25 degree cell-mean observations. This software-only archive does not contain observation data, satellite lookup tables, model tensors, training datasets, or evaluation results. Readers must obtain authorized FY-4B source and geometry files independently. The final model weights remain available separately in the GitHub v0.1.0 release. Apache-2.0 applies to project-owned code; reused components retain their applicable licenses as identified in THIRD_PARTY_NOTICES.md. No dataset license is granted by the software record.",
+  "version": "0.2.0",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "apache-2.0",
+  "keywords": [
+    "data assimilation",
+    "FY-4B",
+    "AGRI",
+    "satellite preprocessing"
+  ]
+}

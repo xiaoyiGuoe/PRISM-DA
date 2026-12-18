@@ -1,0 +1,7 @@
+# Versions used by the release's synthetic preprocessing checks (Python 3.12).
+numpy==1.26.4
+tables==3.10.1
+pandas==2.2.2
+xarray==2023.6.0
+scipy==1.13.1
+ruamel.yaml==0.18.6

@@ -1,0 +1,55 @@
+defaults:
+  source_shape: [2748, 2748]
+  spatial_resolution: "4000M"
+  zenith_max_degrees: 80.0
+  zenith_weighting: "none"
+  minimum_observations: 1
+  require_zero_quality_flags: true
+  target_grid:
+    lat_start: 50.0
+    lat_end: 10.25
+    lon_start: 100.0
+    lon_end: 139.75
+    step_degrees: 0.25
+    shape: [160, 160]
+
+profiles:
+  FY4B_1330E:
+    nominal_longitude: 133.0
+    filename_longitude_tag: "1330E"
+    # Supply the corresponding authorized local files via CLI or this profile.
+    geolocation_lut: ""
+    satellite_zenith_lut: ""
+
+  FY4B_1050E:
+    nominal_longitude: 105.0
+    filename_longitude_tag: "1050E"
+    # Supply the corresponding authorized local files via CLI or this profile.
+    geolocation_lut: ""
+    satellite_zenith_lut: ""
+
+  FY4B_SOUTH_1330E:
+    nominal_longitude: 133.0
+    filename_longitude_tag: "1330E"
+    geolocation_lut: ""
+    satellite_zenith_lut: ""
+    target_grid:
+      lat_start: 10.0
+      lat_end: -29.75
+      lon_start: 100.0
+      lon_end: 139.75
+      step_degrees: 0.25
+      shape: [160, 160]
+
+  FY4B_SOUTH_1050E:
+    nominal_longitude: 105.0
+    filename_longitude_tag: "1050E"
+    geolocation_lut: ""
+    satellite_zenith_lut: ""
+    target_grid:
+      lat_start: 10.0
+      lat_end: -29.75
+      lon_start: 100.0
+      lon_end: 139.75
+      step_degrees: 0.25
+      shape: [160, 160]
